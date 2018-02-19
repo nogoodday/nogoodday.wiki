@@ -9,7 +9,7 @@ That great beauty of a shade tree in your yard is often the cause of a clogged p
 
 Due to warm air circulating in your sewer line, water vapor regularly escapes into the surrounding soil. This vapor will attract roots. Roots will seek out tiny cracks, slightly loose joints or other openings. This will let the roots tap into your sewer line because the roots will find a very dependable source of sustenance.
 
-While clay tile pipes are the most susceptible to this kind of root invasion, even the newer PVC pipes are not immune from roots penetrating.
+_While clay tile pipes are the most susceptible to this kind of root invasion, even the newer PVC pipes are not immune from roots penetrating._
 
 Once roots penetrate your line, fine roots will spread all through your pipes. The roots will cause other debris to get backed and start to bog things down before they completely fill up the pipe. If drainage has started to slow down or if you hear a gurgling sound from your toilet, it will be time to act.
 
