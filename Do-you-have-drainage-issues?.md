@@ -23,6 +23,7 @@ You can’t always find plumbing and heating services together in one company. W
 In Scotland where it snows if your heat goes out you will want a reliable company that will come out day or night and get the problem resolved quickly and as cost effective as possible. You want a company that knows you and your family could freeze to death if a heating problem isn’t taken care of immediately. There can be no waiting until regular business hours for this.
 
 For issues surrounding plumbing problems, you will want your plumbing and heating professionals to be able to handle replacing frozen or cracked pipes in addition to fixing any clogged drains you may have. Even if all you have are clogged drains, it is an emergency to you and you want a company that understands this and is willing to get quick service to you.
+
 It isn’t all that unusual that a service call for a clogged drain to your dishwasher or clothes washer will reveal a much more serious problem. If your plumbing and heating expert informs you that you may have a root bound or clogged sewer line you want to know what the estimate for the repair cost will be from a company you already trust to give great service and reasonable prices.
 
 ![](https://iplaybaby.com/whole-baby-resource/wp-content/uploads/2017/04/building-defenses-1-875x470.jpg)
