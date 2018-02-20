@@ -1,4 +1,4 @@
-The odds are that you will call a building company like LondonEliteTrades.co.uk to fix the drain to your dishwasher, clothes washer or one or more sink drains. When addressing these fairly simple problems they may suspect that you have a much larger issue to deal with. They may suspect a main sewer line is clogged or has roots blocking them.
+The odds are that you will call a building company like [LondonEliteTrades.co.uk](http://londonelitetrades.co.uk/) to fix the drain to your dishwasher, clothes washer or one or more sink drains. When addressing these fairly simple problems they may suspect that you have a much larger issue to deal with. They may suspect a main sewer line is clogged or has roots blocking them.
 
 It is unfortunate but there are some unscrupulous rooter companies that might tell you that you have this kind of bigger problem when, in fact you don’t. To protect yourself against this happening you should ask for a written accounting of what they think your bigger problem is and then send them on their way. Then you can call a different rooter company out to check to see if you do in fact have that type of problem and get an estimate on the cost to repair it.
 
@@ -7,7 +7,7 @@ It is unfortunate but there are some unscrupulous rooter companies that might te
 ### What is the cause
 That great beauty of a shade tree in your yard is often the cause of a clogged pipe that will require a sewer line to be repaired. This is because that tree has thousands of feet of roots that are constantly searching for a source of moisture and warmth. And unfortunately your sewer line is a natural target for those roots.
 
-Due to warm air circulating in your sewer line, water vapor regularly escapes into the surrounding soil. This vapor will attract roots. Roots will seek out tiny cracks, slightly loose joints or other openings. This will let the roots tap into your sewer line because the roots will find a very dependable source of sustenance.
+Due to warm air circulating in your sewer line, water vapor regularly escapes into the [surrounding soil](https://home.howstuffworks.com/home-improvement/plumbing/plumbing-basics-ga1.htm). This vapor will attract roots. Roots will seek out tiny cracks, slightly loose joints or other openings. This will let the roots tap into your sewer line because the roots will find a very dependable source of sustenance.
 
 _While clay tile pipes are the most susceptible to this kind of root invasion, even the newer PVC pipes are not immune from roots penetrating._
 
